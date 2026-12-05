@@ -22,8 +22,8 @@ export default function Pricing({ lang, dict }: { lang: string; dict: any }) {
                 <div className="space-y-4">
                   <h3 className="text-xl font-bold">{name}</h3>
                   <div className="flex items-baseline space-x-2">
-                    <span className="text-4xl font-extrabold">${plan.priceUSD}</span>
-                    <span className="text-slate-400 text-sm">USD ({plan.period})</span>
+                    <span className="text-3xl font-extrabold">{dict.pricing.customLabel}</span>
+                    <span className="text-slate-400 text-sm">{dict.pricing.customNote}</span>
                   </div>
                   <ul className="space-y-3 pt-4 border-t border-slate-800 text-sm text-slate-300">
                     {features.map((feat, i) => (
@@ -41,6 +41,9 @@ export default function Pricing({ lang, dict }: { lang: string; dict: any }) {
             );
           })}
         </div>
+        <p className="text-center text-sm text-slate-400 max-w-2xl mx-auto">
+          {dict.pricing.disclaimer}
+        </p>
       </div>
     </section>
   );

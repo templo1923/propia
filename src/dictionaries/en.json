@@ -1,7 +1,7 @@
 {
   "nav": {
     "services": "Services",
-    "pricing": "Pricing",
+    "pricing": "Custom",
     "method": "Methodology",
     "contact": "Contact",
     "cta": "Start Project"
@@ -10,7 +10,7 @@
     "badge": "Software Engineering & B2B Automation",
     "title": "We build the digital infrastructure and automation that scales your business.",
     "subtitle": "We develop custom web systems, high-performance cloud architectures, and enterprise API integrations for companies across Latin America and globally.",
-    "primaryCta": "Explore Plans & Services",
+    "primaryCta": "Explore Custom Solutions",
     "secondaryCta": "Talk to Engineering"
   },
   "services": {
@@ -34,9 +34,12 @@
     }
   },
   "pricing": {
-    "title": "Transparent Pricing & Plans",
-    "subtitle": "Clear pricing designed for compliance audits, international payment gateways, and direct B2B contracting.",
-    "btn": "Get Started"
+    "title": "Custom-Built Projects",
+    "subtitle": "We do not use fixed rates: every solution is quoted based on scope, technical complexity, integrations, and timeline.",
+    "customLabel": "Custom",
+    "customNote": "Quote based on scope",
+    "btn": "Request a quote",
+    "disclaimer": "The quote is free and delivered in writing after we understand your project."
   },
   "methodology": {
     "title": "Working Methodology",

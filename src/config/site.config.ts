@@ -10,9 +10,9 @@ export const siteConfig = {
   contact: {
     email: "contacto@kiamber.online",
     billingEmail: "contacto@kiamber.online",
-    phone: "+57 311 852 5031",
+    phone: "+57 300 408 5041",
     address: "CL 79 119 95, Bogotá D.C., Colombia",
-    whatsappLink: "https://wa.me/573118525031",
+    whatsappLink: "https://wa.me/573004085041",
   },
   urls: {
     domain: "https://kiamber.online",
@@ -22,8 +22,6 @@ export const siteConfig = {
       id: "audit",
       nameEs: "Auditoría & Optimización Cloud",
       nameEn: "Cloud Audit & Optimization",
-      priceUSD: 190,
-      period: "Pago único",
       featuresEs: [
         "Diagnóstico de seguridad y rendimiento de servidor",
         "Configuración de DNS, SSL y caché avanzado (Cloudflare)",
@@ -42,8 +40,6 @@ export const siteConfig = {
       id: "integration",
       nameEs: "Integración API & Automatización",
       nameEn: "API Integration & Automation",
-      priceUSD: 550,
-      period: "Desde / Proyecto",
       featuresEs: [
         "Desarrollo de conectores REST API a medida",
         "Implementación de flujos CRM o mensajería automatizada",
@@ -62,8 +58,6 @@ export const siteConfig = {
       id: "system",
       nameEs: "Desarrollo de Sistema a Medida",
       nameEn: "Custom Full-Stack System",
-      priceUSD: 1400,
-      period: "Desde / Proyecto",
       featuresEs: [
         "Arquitectura Full-Stack completa (Frontend + Backend + DB)",
         "Panel administrativo personalizado y control de roles",

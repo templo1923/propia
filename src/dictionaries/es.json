@@ -1,7 +1,7 @@
 {
   "nav": {
     "services": "Servicios",
-    "pricing": "Planes",
+    "pricing": "A medida",
     "method": "Metodología",
     "contact": "Contacto",
     "cta": "Iniciar Proyecto"
@@ -10,7 +10,7 @@
     "badge": "Ingeniería de Software & Automatización B2B",
     "title": "Construimos la infraestructura digital y automatización que escala tu empresa.",
     "subtitle": "Desarrollamos sistemas web a medida, arquitecturas cloud de alto rendimiento e integraciones API empresariales para compañías en Latinoamérica y el mundo.",
-    "primaryCta": "Explorar Planes y Servicios",
+    "primaryCta": "Ver soluciones a medida",
     "secondaryCta": "Hablar con Ingeniería"
   },
   "services": {
@@ -34,9 +34,12 @@
     }
   },
   "pricing": {
-    "title": "Planes y Tarifas Transparentes",
-    "subtitle": "Precios claros diseñados para auditorías de cumplimiento, pasarelas de pago internacionales y contratación B2B directa.",
-    "btn": "Contratar Servicio"
+    "title": "Proyectos a la medida",
+    "subtitle": "No manejamos tarifas fijas: cada solución se cotiza según el alcance, la complejidad técnica, las integraciones y el plazo.",
+    "customLabel": "A la medida",
+    "customNote": "Cotización según alcance",
+    "btn": "Solicitar cotización",
+    "disclaimer": "La cotización es gratuita y se entrega por escrito después de entender tu proyecto."
   },
   "methodology": {
     "title": "Metodología de Trabajo",
