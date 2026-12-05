@@ -8,8 +8,9 @@ import Footer from "@/components/Footer";
 import esDict from "@/dictionaries/es.json";
 import enDict from "@/dictionaries/en.json";
 
-export default function Page({ params }: { params: { lang: string } }) {
-  const lang = params.lang === "en" ? "en" : "es";
+export default async function Page({ params }: { params: Promise<{ lang: string }> }) {
+  const { lang: rawLang } = await params;
+  const lang = rawLang === "en" ? "en" : "es";
   const dict = lang === "en" ? enDict : esDict;
 
   return (
@@ -20,7 +21,7 @@ export default function Page({ params }: { params: { lang: string } }) {
         <Services dict={dict} />
         <Pricing lang={lang} dict={dict} />
         <Methodology dict={dict} />
-        <ContactForm dict={dict} />
+        <ContactForm lang={lang} dict={dict} />
       </main>
       <Footer lang={lang} dict={dict} />
     </div>

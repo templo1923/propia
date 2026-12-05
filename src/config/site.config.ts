@@ -1,21 +1,21 @@
 export const siteConfig = {
   brand: {
-    name: "Kiamber Corp",
-    legalName: "Michael Steber Bermeo Rojas",
-    nit: "1085...-...",
+    name: "Kiamber",
+    commercialName: "KIAMBER",
+    legalName: "BERMEO ROJAS MICHAEL STEBER",
+    nit: "1077012610-6",
     tagline: "Software Engineering & Cloud Infrastructure",
     industry: "Desarrollo de Sistemas Informáticos y Soluciones Cloud",
   },
   contact: {
-    email: "contacto@kiambercorp.com",
-    billingEmail: "soporte@kiambercorp.com",
-    phone: "+57 300 000 0000",
-    address: "Bogotá D.C., Colombia",
-    whatsappLink: "https://wa.me/573000000000",
+    email: "contacto@kiamber.online",
+    billingEmail: "contacto@kiamber.online",
+    phone: "+57 311 852 5031",
+    address: "CL 79 119 95, Bogotá D.C., Colombia",
+    whatsappLink: "https://wa.me/573118525031",
   },
   urls: {
-    domain: "https://kiambercorp.com",
-    github: "https://github.com/kiamber",
+    domain: "https://kiamber.online",
   },
   pricingPlans: [
     {

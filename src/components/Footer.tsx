@@ -9,9 +9,10 @@ export default function Footer({ lang, dict }: { lang: string; dict: any }) {
           <h3 className="text-white font-bold text-lg">{siteConfig.brand.name}</h3>
           <p className="text-sm">{siteConfig.brand.tagline}</p>
           <div className="text-xs space-y-1 text-slate-500 pt-2">
-            <p><strong>Razón Social:</strong> {siteConfig.brand.legalName}</p>
+            <p><strong>Nombre legal:</strong> {siteConfig.brand.legalName}</p>
+            <p><strong>Nombre comercial:</strong> {siteConfig.brand.commercialName}</p>
             <p><strong>NIT:</strong> {siteConfig.brand.nit}</p>
-            <p><strong>Ubicación:</strong> {siteConfig.contact.address}</p>
+            <p><strong>Domicilio:</strong> {siteConfig.contact.address}</p>
           </div>
         </div>
         <div className="space-y-2">
@@ -28,6 +29,7 @@ export default function Footer({ lang, dict }: { lang: string; dict: any }) {
           <ul className="text-sm space-y-1">
             <li><Link href={`/${lang}/terminos`} className="hover:text-white transition">{dict.footer.terms}</Link></li>
             <li><Link href={`/${lang}/privacidad`} className="hover:text-white transition">{dict.footer.privacy}</Link></li>
+            <li><Link href={`/${lang}/eliminacion-de-datos`} className="hover:text-white transition">{dict.footer.deletion}</Link></li>
             <li><Link href={`/${lang}/reembolsos`} className="hover:text-white transition">{dict.footer.refunds}</Link></li>
             <li><Link href={`/${lang}/entregas`} className="hover:text-white transition">{dict.footer.delivery}</Link></li>
           </ul>
