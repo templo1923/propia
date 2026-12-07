@@ -22,7 +22,7 @@
     },
     "item2": {
       "title": "Automatización CRM e Integración de APIs",
-      "desc": "Conexión de flujos empresariales, integración oficial con WhatsApp Cloud API, bots de atención y sincronización de bases de datos en tiempo real."
+      "desc": "Conexión de flujos empresariales, integración con la API de WhatsApp Cloud, bots de atención y sincronización de bases de datos en tiempo real."
     },
     "item3": {
       "title": "Arquitectura Cloud & DevOps",
