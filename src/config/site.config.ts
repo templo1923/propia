@@ -9,10 +9,10 @@ export const siteConfig = {
   },
   contact: {
     email: "contacto@kiamber.online",
-    billingEmail: "contacto@kiamber.online",
-    phone: "+57 300 408 5041",
+    billingEmail: "maikolbermeo10@gmail.com | contacto@kiamber.online",
+    phone: "+57 311 852 50 31 | +57 300 408 5041",
     address: "CL 79 119 95, Bogotá D.C., Colombia",
-    whatsappLink: "https://wa.me/573004085041",
+    whatsappLink: "https://wa.me/573118525031",
   },
   urls: {
     domain: "https://kiamber.online",
